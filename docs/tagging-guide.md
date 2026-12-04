@@ -49,7 +49,7 @@ How the book feels to read. Use 2 to 4 words, such as `warm`, `heavy`, `funny`, 
 
 Any book with dark, violent or bleak content must include `heavy` or `dark`, even if it is fast, funny or satirical. A light tone must never hide a hard book.
 
-### needs
+### book_attributes
 What the book can give a reader right now. Choose one or more of these six:
 
 | Need | Pick it when the book… |
