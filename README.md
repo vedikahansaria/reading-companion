@@ -19,11 +19,11 @@ From any book, the next one can make one of four moves:
 - **Contrast:** a change of subject on purpose, to give you relief or a fresh view.
 
 ## How the catalog works
-To find a next book, start from the book a reader just finished. Look up its `leads_to` themes, or follow a journey from one of its themes. Then pick books whose `themes` match. Use `needs`, `tone` and `content_notes` to choose the one that fits where the reader is now.
+To find a next book, start from the book a reader just finished. Look up its `leads_to` themes, or follow a journey from one of its themes. Then pick books whose `themes` match. Use `book_attributes`, `tone` and `content_notes` to choose the one that fits where the reader is now.
 
 ## What's in each folder
 - **`data/`**
-  - `books.csv`: the catalog, one row per book. Each row covers what the book is about (`themes`), how it feels (`tone`), what it gives a reader (`needs`), where a reader might be before it (`leads_from`), what they might be ready for after it (`leads_to`), content notes, and who picked it (`source`).
+  - `books.csv`: the catalog, one row per book. Each row covers what the book is about (`themes`), how it feels (`tone`), what it gives a reader (`book_attributes`), where a reader might be before it (`leads_from`), what they might be ready for after it (`leads_to`), content notes, and who picked it (`source`).
   - `theme_journeys.csv`: the theme map. Each row links one theme to another, with the move, when a reader is ready for it (`ready_when`) and a one-line reason.
 - **`docs/`**
   - `theme-vocabulary.md`: the fixed list of 32 themes. `themes` and `leads_to` use only these words, so books can be linked.
