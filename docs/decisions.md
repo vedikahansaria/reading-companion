@@ -12,7 +12,7 @@ A log of product decisions and why they were made. Newest decisions are at the b
 | 2026-11-27 | Record the year of first publication in any language, and put translation dates in `confidence_notes`. | One clear rule for every book, translated or not. |
 | 2026-11-27 | Use the published title, *The Forest of Enchantments* (plural), not the title as first requested. | The catalog should match what readers will find in a shop. |
 | 2026-11-27 | Mark each row `high` or `low` confidence, and say which tags are uncertain in `confidence_notes`. | Tags were filled in before every book was checked. Low-confidence rows show where to check first. |
-| 2026-11-27 | Limit `needs` to six values: comfort, escape, perspective, meaning, inspiration, laughter. | A fixed list lets books be matched on what a reader needs. |
+| 2026-11-27 | Limit `book_attributes` to six values: comfort, escape, perspective, meaning, inspiration, laughter. | A fixed list lets books be matched on what a reader needs. |
 | 2026-11-27 | Set rough length bands: short is under about 250 pages, medium 250 to 450, long over 450. | Page counts vary by edition, so bands are more useful than exact numbers. |
 | 2026-11-27 | Name heavy topics in `content_notes`, and leave it empty only if there is truly nothing to flag. | Readers in a hard place need to know what a book contains before they start. |
 
